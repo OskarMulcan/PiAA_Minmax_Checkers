@@ -1,0 +1,8 @@
+#ifndef CHECKERS_GAMERESULT_H
+#define CHECKERS_GAMERESULT_H
+
+
+enum class GameResult { ONGOING, PLAYER_WINS, AI_WINS, DRAW };
+
+
+#endif //CHECKERS_GAMERESULT_H
